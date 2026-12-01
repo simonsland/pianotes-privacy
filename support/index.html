@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- 主操作是联系开发者，常见问题次之。沿用隐私页的纸色、墨色、紫色链接、版心和衬线标题。 -->
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="小识谱技术支持。联系开发者，或查看声音、语言和练习记录的常见问题。">
+  <title>小识谱技术支持 · PiaNotes Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #faf8f5;
+      --ink: #241f2a;
+      --link: #603d86;
+      --line: #d5cedb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #201e24;
+        --ink: #f5f0f7;
+        --link: #d3b5f0;
+        --line: #514756;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.8 system-ui, sans-serif; }
+    main { max-width: 46rem; margin: auto; padding: 2rem clamp(1.25rem, 5vw, 3rem) 5rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
+    a { color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    h1, h2 { font: 600 clamp(1.9rem, 5vw, 2.8rem)/1.2 Georgia, serif; margin: 2rem 0 .75rem; }
+    .faq-heading { font: 600 1.15rem/1.5 system-ui, sans-serif; margin: 2rem 0 .75rem; }
+    p { margin: .5rem 0 1rem; }
+    .contact { display: inline-block; font-weight: 600; padding-block: .5rem; }
+    dl { margin: 0; }
+    dt { font-weight: 600; margin-top: 1rem; }
+    dd { margin: .25rem 0 0; }
+    article + article { border-top: 1px solid var(--line); margin-top: 3rem; }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="语言与隐私 / Language and privacy">
+    <a href="#zh">简体中文</a>
+    <a href="#en" lang="en">English</a>
+    <a href="../">隐私政策 / Privacy Policy</a>
+  </nav>
+
+  <article aria-labelledby="zh">
+    <h1 id="zh">小识谱技术支持</h1>
+    <p>使用小识谱遇到问题，或想建议一项功能？可以通过 GitHub 联系开发者。</p>
+    <a class="contact" href="https://github.com/simonsland/pianotes-privacy/issues">在 GitHub 提交问题或建议</a>
+    <p>请附上 App 版本、设备型号、系统版本和复现步骤。App 版本可在「设置 → 关于」中查看。发帖需要 GitHub 账号，内容会公开显示，请勿附上联系方式、练习记录或其他个人信息。</p>
+
+    <h2 class="faq-heading">常见问题</h2>
+    <dl>
+      <dt>练习时没有声音</dt>
+      <dd>先检查小识谱「设置 → 反馈」里的静音选项，再检查系统媒体音量和当前音频输出设备。</dd>
+      <dt>如何切换语言？</dt>
+      <dd>在 iPhone 或 iPad 的系统设置里找到小识谱，调整 App 的首选语言。</dd>
+      <dt>如何清除练习记录？</dt>
+      <dd>在小识谱打开「设置 → 隐私 → 删除所有练习数据」，然后确认删除。</dd>
+    </dl>
+  </article>
+
+  <article lang="en" aria-labelledby="en">
+    <h2 id="en">PiaNotes Support</h2>
+    <p>Need help with PiaNotes or have a feature request? You can contact the developer on GitHub.</p>
+    <a class="contact" href="https://github.com/simonsland/pianotes-privacy/issues">Report an issue or suggest a feature on GitHub</a>
+    <p>Include the app version, device model, OS version, and steps to reproduce the issue. Find the app version in Settings → About. Posting requires a GitHub account, and posts are public. Leave out contact details, practice records, and other personal information.</p>
+
+    <h3 class="faq-heading">Frequently asked questions</h3>
+    <dl>
+      <dt>Why is there no sound during practice?</dt>
+      <dd>Check the mute option in Settings → Feedback, then check your device’s media volume and audio output.</dd>
+      <dt>How do I change the language?</dt>
+      <dd>Find PiaNotes in the Settings app on your iPhone or iPad and change its preferred language.</dd>
+      <dt>How do I clear my practice history?</dt>
+      <dd>In PiaNotes, go to Settings → Privacy → Delete all practice data and confirm the deletion.</dd>
+    </dl>
+  </article>
+</main>
+</body>
+</html>
